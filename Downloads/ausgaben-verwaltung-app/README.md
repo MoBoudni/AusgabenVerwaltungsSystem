@@ -3,7 +3,7 @@
 Ein modernes Ausgabenverwaltungssystem mit:
 
 - **Backend**: Spring Boot + MySQL (REST API)
-- **Frontend**: React + ShadCN/ui + Recharts (ohne Vaadin)
+- **Frontend**: React + ShadCN/ui + Recharts
 - **Features**: Dashboard, Ausgabenverwaltung, Kategorien, Berichte
 
 ## Technologien
